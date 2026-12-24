@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#101713">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pocket Snake">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Pocket Snake</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">POCKET ARCADE · 001</div>
+        <h1>Snake<span class="period">.</span></h1>
+      </div>
+      <button id="soundBtn" class="icon-button" aria-label="Toggle sound" title="Toggle sound">♪</button>
+    </header>
+
+    <section class="stats" aria-label="Game statistics">
+      <div class="stat"><span class="stat-label">SCORE</span><strong id="score">000</strong></div>
+      <div class="stat"><span class="stat-label">BEST</span><strong id="best">000</strong></div>
+      <div class="stat"><span class="stat-label">SPEED</span><strong id="speed">01</strong></div>
+    </section>
+
+    <section class="game-wrap">
+      <div class="game-heading">
+        <span id="status">READY WHEN YOU ARE</span>
+        <span class="live-dot"></span>
+      </div>
+      <div class="board-frame">
+        <canvas id="board" width="360" height="360" aria-label="Snake game board"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <div class="overlay-kicker">POCKET ARCADE</div>
+            <h2 id="overlayTitle">One more go?</h2>
+            <p id="overlayText">Collect the dots. Avoid the walls and your own tail.</p>
+            <button id="mainBtn" class="primary-button">Start game <span>→</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="action-row">
+      <button id="pauseBtn" class="secondary-button" disabled>Ⅱ <span>Pause</span></button>
+      <button id="restartBtn" class="secondary-button">↻ <span>Restart</span></button>
+    </div>
+
+    <section class="controls" aria-label="Directional controls">
+      <div class="control-hint">SWIPE THE BOARD OR USE THE CONTROLS</div>
+      <div class="dpad">
+        <span></span><button data-dir="up" aria-label="Up">↑</button><span></span>
+        <button data-dir="left" aria-label="Left">←</button><button data-dir="down" aria-label="Down">↓</button><button data-dir="right" aria-label="Right">→</button>
+      </div>
+    </section>
+
+    <footer><span>MADE FOR THE IN-BETWEEN MOMENTS</span><span>v1.0</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
